@@ -1,19 +1,20 @@
+
 <p align="left">
-  <img src="assets/header.svg" alt="Alberto Mier — Backend / AI / Systems" width="100%">
+  <img src="assets/header.svg" alt="Alberto Mier — Full-stack software engineer and founder. Web, mobile, infrastructure and AI." width="100%">
 </p>
 
-**Software developer & founder of LTR Digital Solutions.**  
+**Full-stack software engineer & founder of [LTR Digital Solutions](https://www.ltrdigitalsolutions.com).**  
 Based in Cantabria, Spain.
 
-[Website](https://www.albertomier.com) · [LTR Digital Solutions](https://www.ltrdigitalsolutions.com) · [LinkedIn](https://www.linkedin.com/in/Alberto-Mier-Fernandez) · [Instagram](https://www.instagram.com/a.mier48) · [Español](README.es.md)
+[Website](https://www.albertomier.com) · [LinkedIn](https://www.linkedin.com/in/Alberto-Mier-Fernandez) · [Instagram](https://www.instagram.com/a.mier48) · [Español](README.es.md)
 
 ## About
 
-I've been building software for over a decade. I started with web development and spent several years working on native Android and iOS applications before moving further into backend engineering, APIs and infrastructure.
+I've been building software for over a decade, working across frontend and backend development, native mobile applications, APIs, databases and infrastructure.
 
-In 2024, I founded [LTR Digital Solutions](https://github.com/ltr-digital-solutions), where I develop custom software, web platforms, mobile apps and AI-powered automation for businesses. I also created LTR Studio, a SaaS platform for building websites.
+In 2024, I founded [LTR Digital Solutions](https://github.com/ltr-digital-solutions), where I build custom software, web platforms, mobile apps and AI-powered automation for businesses. I also created LTR Studio, a SaaS platform for building websites.
 
-My current work focuses on AI agents, the Model Context Protocol (MCP), retrieval systems and developer tooling. I'm particularly interested in making these systems reliable, testable and maintainable.
+My current interests include applied AI, agent architectures, retrieval-augmented generation, the Model Context Protocol (MCP) and developer tools. I enjoy working across the entire software lifecycle, from the first architectural decisions to deployment and production operations.
 
 ## Selected projects
 
@@ -21,7 +22,7 @@ My current work focuses on AI agents, the Model Context Protocol (MCP), retrieva
 | :--- | :--- |
 | [**PromptForge**](https://github.com/mier48/prompt-forge) | Prompt compiler for OpenAI, Anthropic and Gemini. |
 | [**Humanizer MCP**](https://github.com/mier48/humanizer-mcp) | Local editorial engine for Spanish and English, with style analysis and rewrite integrity checks. |
-| [**Mountain Intelligence**](https://github.com/mier48/mountain-intelligence-mcp) | Technical equipment catalog and rule-based recommendations for mountain sports. |
+| [**Mountain Intelligence**](https://github.com/mier48/mountain-intelligence-mcp) | Technical equipment catalog, product comparison and rule-based recommendations for mountain sports. |
 | [**Art Direction MCP**](https://github.com/ltr-digital-solutions/mcp-art-direction) | Art direction workflows for AI-generated visual content. |
 
 ### Financial Intelligence
@@ -34,18 +35,20 @@ A suite of MCP servers for market research and quantitative analysis.
 | [Financial News](https://github.com/mier48/financial-news-mcp) | Financial news, regulatory filings and macroeconomic releases. |
 | [Portfolio Intelligence](https://github.com/mier48/portfolio-intelligence-mcp) | Portfolio risk, allocation, simulation and valuation. |
 
-[All personal repositories](https://github.com/mier48?tab=repositories) · [Company repositories](https://github.com/ltr-digital-solutions?tab=repositories)
+[Personal repositories](https://github.com/mier48?tab=repositories) · [Company repositories](https://github.com/ltr-digital-solutions?tab=repositories)
 
 ## Engineering
 
-| Area | Stack |
+| Area | Technologies and practices |
 | :--- | :--- |
+| Frontend | `JavaScript` `TypeScript` `HTML` `CSS` `Next.js` |
 | Backend & APIs | `Python` `Django` `FastAPI` `PHP` `Laravel` |
+| Mobile | `Kotlin` `Java` `Swift` `Flutter` `Jetpack Compose` |
+| Data | `PostgreSQL` `MySQL` `Redis` |
+| Infrastructure & DevOps | `Linux` `Docker` `CI/CD` `Server administration` |
 | Applied AI | `LLMs` `MCP` `RAG` `AI agents` `Evaluation` |
-| Data & infrastructure | `PostgreSQL` `Redis` `MySQL` `Docker` `Linux` `CI/CD` |
-| Mobile | `Kotlin` `Java` `Swift` `Flutter` |
-| Other languages | `Go` `Rust` `JavaScript` |
+| Other languages | `Go` `Rust` `C#` |
 
-I prefer straightforward architectures, explicit contracts and software that is easy to operate and change.
+I prefer straightforward architectures, explicit contracts and software that is easy to test, operate and maintain.
 
-When I'm away from the keyboard, you'll usually find me in the mountains.
+Outside of software, you'll usually find me in the mountains.
