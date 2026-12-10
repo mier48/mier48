@@ -1,74 +1,47 @@
-# 👋 **Alberto Mier**
+**Software developer & founder of LTR Digital Solutions.**  
+Based in Cantabria, Spain.
 
-## 🚀 CEO & Founder at LTR Digital Solutions
+[Website](https://www.albertomier.com) · [LTR Digital Solutions](https://www.ltrdigitalsolutions.com) · [LinkedIn](https://www.linkedin.com/in/Alberto-Mier-Fernandez) · [X](https://x.com/alberto_mier) · [Instagram](https://www.instagram.com/a.mier48) · [Español](README.es.md)
 
-### **Full-Stack Developer Especializado en Android, iOS y Web**
+## About
 
-¡Bienvenido a mi perfil de GitHub! Soy **Alberto**, fundador de **LTR Digital Solutions**, una empresa dedicada a ofrecer soluciones tecnológicas innovadoras a autónomos, pequeñas y medianas empresas. Durante mi carrera, he acumulado experiencia en múltiples áreas del desarrollo de software, siempre enfocado en la creación de herramientas tecnológicas que impulsen negocios.
+I've been building software for over a decade. I started with web development and spent several years working on native Android and iOS applications before moving further into backend engineering, APIs and infrastructure.
 
----
+In 2024, I founded [LTR Digital Solutions](https://github.com/ltr-digital-solutions), where I develop custom software, web platforms, mobile apps and AI-powered automation for businesses. I also created LTR Studio, a SaaS platform for building websites.
 
-## 🛠️ **Sobre mí**
+My current work focuses on AI agents, the Model Context Protocol (MCP), retrieval systems and developer tooling. I'm particularly interested in making these systems reliable, testable and maintainable.
 
-- **📌 Fundador y CEO de LTR Digital Solutions:** Mi empresa, fundada en 2024, se especializa en:
-  - **SEO**
-  - **Páginas web a medida**
-  - **Desarrollo de software personalizado**
-  - **Automatizaciones con inteligencia artificial**
-  - **Chatbots**
-  - **Aplicaciones móviles**
-- **💻 Creador de LTR Studio:** Una plataforma SaaS que permite a los usuarios crear páginas web de manera sencilla y eficiente, sin necesidad de conocimientos técnicos avanzados.
-- **🎯 Trayectoria profesional:** 
-  - Durante 3 años trabajé intensivamente con **PHP** y **Laravel**, de los cuales el último año combiné este trabajo con desarrollo móvil en **Android** (Java) y **Swift** para iOS.
-  - Otros 3 años los dediqué exclusivamente al desarrollo móvil, especializándome en **Android** con **Java** y **Kotlin**.
-  - En el último año y medio, he diversificado mis habilidades enfocándome en **PHP** con **Laravel**, **Go** y, en menor medida, explorando **Python** y **Rust**.
-- **📚 Aprendizaje Continuo:** Actualmente, estoy ampliando mis habilidades con lenguajes modernos como **Python**, **Rust** y **Go**. También me dedico a explorar:
-  - **IA no-code**
-  - **Ciberseguridad**
-- **🐧 Linux Enthusiast:** Soy un apasionado de **Linux** y actualmente utilizo **Garuda Linux** basado en Arch, aprovechando su versatilidad y personalización.
+## Selected projects
 
----
+| Project | Description |
+| :--- | :--- |
+| [**PromptForge**](https://github.com/mier48/prompt-forge) | Prompt compiler for OpenAI, Anthropic and Gemini. |
+| [**Humanizer MCP**](https://github.com/mier48/humanizer-mcp) | Local editorial engine for Spanish and English, with style analysis and rewrite integrity checks. |
+| [**Mountain Intelligence**](https://github.com/mier48/mountain-intelligence-mcp) | Technical equipment catalog and rule-based recommendations for mountain sports. |
+| [**Art Direction MCP**](https://github.com/ltr-digital-solutions/mcp-art-direction) | Art direction workflows for AI-generated visual content. |
 
-## 🛠️ **Habilidades técnicas**
+### Financial Intelligence
 
-### Lenguajes de programación:
-- **Experto en:** Java, Kotlin, Swift, PHP, Python, Go, Rust, C#
-- **Con experiencia en:** HTML, CSS, JavaScript, Angular (aunque no es de mis favoritos)
+A suite of MCP servers for market research and quantitative analysis.
 
-### Desarrollo móvil:
-- **Android:** Java, Kotlin, Jetpack Compose
-- **iOS:** Swift, Xcode
+| Repository | Focus |
+| :--- | :--- |
+| [Market Intelligence](https://github.com/mier48/market-intelligence-mcp) | Market data, fundamentals and technical indicators. |
+| [Financial News](https://github.com/mier48/financial-news-mcp) | Financial news, regulatory filings and macroeconomic releases. |
+| [Portfolio Intelligence](https://github.com/mier48/portfolio-intelligence-mcp) | Portfolio risk, allocation, simulation and valuation. |
 
-### Desarrollo web:
-- **Backend:** PHP (Laravel, Slim), Python (Django)
-- **Frontend:** HTML, CSS, Twig
-- **Bases de datos:** MySQL
+[All personal repositories](https://github.com/mier48?tab=repositories) · [Company repositories](https://github.com/ltr-digital-solutions?tab=repositories)
 
-### Automatización e inteligencia artificial:
-- **Herramientas no-code:** Integración y automatización con plataformas IA.
+## Engineering
 
----
+| Area | Stack |
+| :--- | :--- |
+| Backend & APIs | `Python` `Django` `FastAPI` `PHP` `Laravel` |
+| Applied AI | `LLMs` `MCP` `RAG` `AI agents` `Evaluation` |
+| Data & infrastructure | `PostgreSQL` `Redis` `MySQL` `Docker` `Linux` `CI/CD` |
+| Mobile | `Kotlin` `Java` `Swift` `Flutter` |
+| Other languages | `Go` `Rust` `JavaScript` |
 
-## 🔍 **Actualmente enfocado en**
+I prefer straightforward architectures, explicit contracts and software that is easy to operate and change.
 
-- **Lenguajes modernos:** Profundizando en **Python**, **Rust** y **Go**.
-- **Ciberseguridad:** Explorando estrategias para proteger sistemas y datos.
-- **Inteligencia Artificial no-code:** Implementando soluciones prácticas y accesibles.
-- **Automatización avanzada:** Desarrollando herramientas inteligentes para empresas.
-
----
-
-## 🌍 **Encuéntrame en**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alberto_Mier_Fernandez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/Alberto-Mier-Fernandez)  
-[![Web](https://img.shields.io/badge/Web-albertomier.com-14a1f0?style=for-the-badge&logo=dev.to&logoColor=white&labelColor=101010)](https://www.albertomier.com)  
-[![Twitter](https://img.shields.io/badge/Twitter-@alberto_mier-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=101010)](https://x.com/alberto_mier)  
-[![Instagram](https://img.shields.io/badge/Instagram-a.mier48-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=101010)](https://www.instagram.com/a.mier48)
-
----
-
-## 💡 **Proyectos destacados**
-- **LTR Studio:** SaaS innovador para la creación de páginas web. Ideal para autónomos y pequeñas empresas.
-- **Aplicaciones móviles:** Desarrollo de aplicaciones robustas para Android e iOS.
-
----
+When I'm away from the keyboard, you'll usually find me in the mountains.
