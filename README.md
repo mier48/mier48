@@ -1,7 +1,11 @@
+<p align="left">
+  <img src="assets/header.svg" alt="Alberto Mier — Backend / AI / Systems" width="100%">
+</p>
+
 **Software developer & founder of LTR Digital Solutions.**  
 Based in Cantabria, Spain.
 
-[Website](https://www.albertomier.com) · [LTR Digital Solutions](https://www.ltrdigitalsolutions.com) · [LinkedIn](https://www.linkedin.com/in/Alberto-Mier-Fernandez) · [X](https://x.com/alberto_mier) · [Instagram](https://www.instagram.com/a.mier48) · [Español](README.es.md)
+[Website](https://www.albertomier.com) · [LTR Digital Solutions](https://www.ltrdigitalsolutions.com) · [LinkedIn](https://www.linkedin.com/in/Alberto-Mier-Fernandez) · [Instagram](https://www.instagram.com/a.mier48) · [Español](README.es.md)
 
 ## About
 
